@@ -6,9 +6,13 @@
 
 ### Cole 
 
-Decompression Sickness
+####Decompression Sickness
 
-Nitrogen Narcosis
+Decompression sickness is an illness suffered by divers, pilots in unpressurized cabins, and unfortunate astronauts. The cause for divers is being in the water too deep for too long. The medical cause is bubbles of inert gas forming in the body due to unsafe pressure variations. Symptoms include joint pain, itching, swelling of the skin, weakness, and in worse cases headaches, dizziness, shortness of breath, and ultimately death.
+
+####Nitrogen Narcosis
+
+Nitrogen Narcosis is a dangerous condition brought on by diving at depths of over 60 feet. At 60 feet, effects may be present but not noticeable, but at 100 feet effects are present and noticeable. Cause for narcosis is the pressurization of nitrogen due to depth. Effects of narcosis are those typical of a high, including euphoria, overconfidence, impaired reasoning and motor skills, mild amnesia, and lack of good judgment.
 
 ### Justin
 
