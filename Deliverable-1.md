@@ -2,7 +2,10 @@
 
 ### Shenung
 #### Dive Profile
+A dive profile describes the amount of pressure a diver can be exposed to for the duration of a dive.  They can come in many different graph types that are often marked with the depth going down, and time running from left to right.  The dive profiles are used for planning dives where the diver can see how far and for how long they can stay underwater at a safe level.  A few things that are also taken into account in the dive profile is the change in ambient pressure on the surface and the decompression time needed before resurfacing. A couple types of the dive profiles are square profiles, which show a graph where the diver will dive to max depth and then ascend directly at a safe rate, and another profile called multi-level diving, which is used where the landscape under water permit for the diver to dive in a more triangular shape then in a square one. A few things that are also taken into account in the dive profile is the change in ambient pressure on the surface and the decompression time needed before resurfacing. 
+
 #### Safety or Decompression Stop
+Decompression stop a diver takes is when the diver is reducing the amount of ambient pressure that the diver experienced during the ascent from depth.  This process removes the dissolved gasses from the diver’s body such as nitrogen.  As the diver descends deeper, the ambient pressure rises and the gas that is breathed in is also applied at the same ambient pressure.  This causes some of the gas to dissolve into the blood and sometimes forming bubbles in the blood which can cause sickness.  Ascending to fast can cause these gasses and ambient pressure to become fatal. 
 
 ### Cole 
 
